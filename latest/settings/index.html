@@ -20,7 +20,7 @@
       
       
       <link rel="icon" href="../images/favicon.ico">
-      <meta name="generator" content="mkdocs-ProperDocs 1.6.7, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-ProperDocs 1.6.7, mkdocs-material-9.8.2">
     
     
       
@@ -3469,9 +3469,10 @@ logs a warning when one of those changes:</p>
 <p>It looks for <code>users.yaml</code> in the same locations. <code>sudo phenix</code> searches as
 the user that runs <code>sudo</code>, so it also searches that user's
 <code>$HOME/.config/phenix</code>.</p>
-<p>phēnix creates the default log directory, <code>$HOME/phenix_logs</code>
-(<code>/var/log/phenix</code> as root), and, if it finds no config file, an empty
-<code>config.yaml</code> in <code>$HOME/.config/phenix/</code> (<code>/etc/phenix/</code> as root).</p>
+<p>When phēnix first writes the system log, it creates the log directory
+(<code>$HOME/phenix_logs</code> by default, <code>/var/log/phenix</code> as root). If it finds no
+config file, it creates an empty <code>config.yaml</code> in <code>$HOME/.config/phenix/</code>
+(<code>/etc/phenix/</code> as root).</p>
 <h3 id="example-configuration">Example Configuration<a class="headerlink" href="#example-configuration" title="Permanent link">¶</a></h3>
 <div class="language-yaml highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">base-dir</span><span class="p">:</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">minimega</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/tmp/minimega</span>
@@ -4082,7 +4083,7 @@ waits, in seconds.</p>
       <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
     
     
-      <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   

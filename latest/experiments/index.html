@@ -20,7 +20,7 @@
       
       
       <link rel="icon" href="../images/favicon.ico">
-      <meta name="generator" content="mkdocs-ProperDocs 1.6.7, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-ProperDocs 1.6.7, mkdocs-material-9.8.2">
     
     
       
@@ -4189,6 +4189,10 @@ tells you which experiments it will skip, and offers to retry any that fail.</p>
 <p>Optionally, you can use the <code>--dry-run</code> flag to do everything except call out to
 minimega. <code>--vlan-min</code> and <code>--vlan-max</code> set the VLAN range for just this
 start.</p>
+<p><code>phenix exp start all</code> starts every stopped experiment at the same time.
+<code>phenix exp stop all</code> and <code>phenix exp restart all</code> do the same for every
+running experiment. An experiment that fails does not stop the others, and the
+command ends with an error that lists each failure.</p>
 <p>While <code>phenix exp start</code> runs, the Experiments page of the web UI shows the
 experiment as <code>starting</code> after a page refresh. phēnix refuses a second start of
 the experiment until the first start ends.</p>
@@ -4805,7 +4809,7 @@ file out, it still writes the archive (with <code>MISSING.txt</code>) and then f
       <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
     
     
-      <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   
